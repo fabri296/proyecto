@@ -1,0 +1,70 @@
+body{
+    font-size: 25px;
+    background-color: black;
+}
+.general{
+    display: inline-block;
+    padding: 10px;
+    font-family: 'UnifrakturCook',cursive;
+    display: flex;
+     justify-content: space-between;
+     align-items: center;
+     color: black;
+     background-color: red;
+     
+}
+li{
+    list-style: none;
+   margin-right: 500px;
+   font-size: 50px;
+    
+}
+ul{
+    display: flex;
+    text-align: center;
+}
+.top{
+    display: flex;
+    width: 800px;
+    height: 500px;
+    margin-bottom: 20px;
+}
+.top2{
+    position: absolute;
+    width: 1000px ;
+    height: 300px ;
+    margin-left: 1020px;
+    top:200px;
+    font-family: 'Balsamiq Sans', cursive;
+    font-size: 35px;
+    color:white;
+}
+h2{
+    text-align: center;
+    font-family: 'UnifrakturCook',cursive;
+    color: red;
+}
+.disco{
+    display: flex;
+}
+.disc img{
+    width: 350px;
+    height: 300px;
+    margin: 14px;
+}
+.disc h3{
+    text-align: center;
+    font-family: 'UnifrakturCook',cursive;
+    color:red
+}
+.disc a{
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    padding: 20px;
+    color:red
+    
+}
+
+
+

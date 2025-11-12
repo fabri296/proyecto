@@ -1,0 +1,15 @@
+img{
+   position: absolute;
+}
+.vara{
+  left:321px ;
+  top:472px;
+}
+.centro{
+    left: 260px ;
+    top: 284px;
+  z-index: 3;
+}
+.veleta{
+     z-index:2;
+}

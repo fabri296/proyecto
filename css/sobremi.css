@@ -1,0 +1,42 @@
+body{
+    font-size: 25px;
+}
+.blog{
+    background: url(../img/blog.jpg);
+    height: 100vh;
+}
+.presentacion{
+    background-color: #EFE4B0;
+    padding: 20px;
+    font-family: 'roboto', sans-serif;
+    display: flex;
+    justify-content: space-between;
+}
+ul{
+    display: flex;
+}
+li{
+    list-style: none;
+    margin-right: 20px;
+}
+.parrafo{
+     position: absolute;
+    width: 1000px ;
+    height: 300px ;
+    margin-left: 1020px;
+    top:200px;
+    font-family: 'Balsamiq Sans', cursive;
+    font-size: 35px;
+    color:black;
+}
+.yo img{
+    width: 1000px;
+    height: 800px;
+}
+a{
+    padding: 15px;
+    background-color: #EFE4B0;
+    margin-right: 10px;
+    text-decoration: none;
+    color: black;
+}
